@@ -16,3 +16,6 @@ En Señales y armónicos, deja la frecuencia en 1000 Hz y la amplitud en 4 Vpp p
 Para reproducir la prueba del ciclo de trabajo, selecciona Tren de pulsos. Al pasar del 25 % al 20 %, el valor medio baja de 1 V a 0,8 V. En la tabla también se ve cómo el primer armónico de amplitud cero pasa del cuarto al quinto.
 
 En Fenómeno de Gibbs puedes reconstruir la onda cuadrada hasta el armónico 3, 15 o 99. Fíjate en el borde del pulso: al aumentar el orden, el sobrepico se concentra cerca del salto y sigue siendo visible.
+
+![alt text](image.png)
+![alt text](image-1.png)
